@@ -721,7 +721,7 @@ section {
 }
 .hero__title {
   font-family: "Manrope", sans-serif;
-  font-size: 4rem;
+  font-size: 2.5rem;
   font-weight: 600;
   line-height: 100%;
   margin-bottom: clamp(30px, 6vw, 60px);

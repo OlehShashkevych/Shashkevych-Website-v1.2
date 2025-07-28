@@ -18,7 +18,7 @@
 
     &__title {
         font-family: $font-family-accent;
-        font-size: 4rem; // Сделаем заголовок чуть меньше на мобильных
+        font-size: 2.5rem; // Сделаем заголовок чуть меньше на мобильных
         font-weight: 600;
         line-height: 100%;
         margin-bottom: clamp(30px,6vw,60px);
