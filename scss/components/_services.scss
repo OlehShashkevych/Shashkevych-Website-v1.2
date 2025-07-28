@@ -1,0 +1,139 @@
+//================ Services Section ================
+
+.services {
+
+    &__subtitle {
+        font-size: 14px;
+        line-height: 2;
+        font-weight: 400;
+        margin-bottom: 1rem;
+    }
+
+    &__title {
+        font-family: $font-family-accent;
+        font-size: 2rem; 
+        font-weight: 700;
+        line-height: 120%;
+        margin-bottom: clamp(40px,5vw,96px);
+        text-align: left;
+        color: $text-color;
+        margin-top: 0;
+        max-width: 576px;
+
+        @media (min-width: $breakpoint-sm) {
+            font-size: 3rem; 
+        }
+    }
+
+    &__grid {
+        display: grid;
+        gap: 20px; 
+        grid-template-columns: 1fr; 
+
+        @media (min-width: $breakpoint-sm) {
+            grid-template-columns: repeat(2, 1fr); 
+        }
+
+        @media (min-width: $breakpoint-md) {
+            grid-template-columns: repeat(4, 1fr); 
+        }
+    }
+}
+
+.service-card {
+    background-color: $text-light;
+    border-radius: 14px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: start;
+
+    &__title {
+        font-size: 18px;
+        font-size: clamp(18px, 16.5915492958px + 0.2816901408vw, 22px);
+        line-height: 120%;
+        margin-bottom: 0;
+        padding: clamp(10px, 3vw, 20px) clamp(20px, 3vw, 30px);
+
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        width: 100%;
+        gap: 8px;
+
+        svg {
+            width: 30px;
+            height: 30px;
+            object-fit: contain;;
+        }
+    }
+
+    &__description {
+        font-size: 14px;
+        flex-grow: 1; 
+        border-top: 1px solid $border-color;
+        padding: clamp(10px, 3vw, 20px) clamp(20px, 3vw, 30px);
+    }
+
+    &__price {
+        display: flex;
+        align-items: flex-end;
+        justify-content: flex-end;
+        font-size: 32px;
+        line-height: 1;
+        flex-grow: 1;
+        border-top: 1px solid $border-color;
+        padding: clamp(10px, 3vw, 20px) clamp(20px, 3vw, 30px);
+        font-weight: 600;
+        width: 100%;
+
+        span {
+            font-size: 12px;
+            line-height: 14px;
+            font-weight: 450;
+            padding-bottom: 2px;
+            margin-inline-end: 8px;
+        }
+
+        sup {
+            margin-inline-start: 4px;
+            font-size: 12px;
+            line-height: 14px;
+            font-weight: 450;
+            padding-bottom: 2px;
+        }
+    }
+
+    &__link {
+
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+        width: 100%;
+        flex-grow: 1;
+        border-top: 1px solid $border-color;
+        padding: clamp(10px, 3vw, 20px) clamp(20px, 3vw, 30px);
+
+        font-size: 16px;
+        line-height: 1;
+        font-weight: 600;
+        color: $text-color;
+
+        svg {
+            width: 24px;
+            height: 24px;
+            object-fit: contain;
+            stroke: $text-color;
+            transition: transform 0.3s ease, stroke 0.3s ease;
+        }
+
+        &:hover {
+            color: $text-color;
+
+            svg {
+                transform: translateX(5px);
+            }
+        }
+    }
+}

@@ -1,0 +1,70 @@
+//================ Hero Section ================
+
+.hero {
+
+    background-color: $secondary-color;
+    margin-bottom: clamp(30px, 6vw, 120px);
+    margin-top: 0;
+    padding-top: clamp(20px, 3vw, 50px);
+    padding-bottom: clamp(30px, 6vw, 120px);
+
+    &__subtitle {
+        font-size: 14px;
+        line-height: 2;
+        font-weight: 400;
+        margin-bottom: 1rem;
+        text-align: center;
+    }
+
+    &__title {
+        font-family: $font-family-accent;
+        font-size: 4rem; // Сделаем заголовок чуть меньше на мобильных
+        font-weight: 600;
+        line-height: 100%;
+        margin-bottom: clamp(30px,6vw,60px);
+        text-align: center;
+        color: $text-color;
+        margin-top: 0;
+        text-transform: uppercase;
+
+        @media (min-width: $breakpoint-sm) {
+            font-size: clamp(42px,-3px + 8vw,170px); // Увеличиваем на больших экранах
+        }
+    }
+
+    &__buttons {
+        margin-top: 30px; // Отступ сверху для кнопок
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+
+        .btn {
+
+            @media (min-width: $breakpoint-sm) {
+                font-size: 24px;
+                height: 60px;
+                line-height: 60px;
+                padding: 0 36px;
+            }
+        }
+    }
+
+    &__image {
+        margin-top: clamp(30px, 6vw, 60px);
+        width: 100%;
+        height: auto;
+        border-radius: 14px;
+        overflow: hidden;
+        padding: 7vw 4vw;
+        background-color: $primary-color;
+
+        img {
+            width: 100%;
+            height: auto;
+            aspect-ratio: 3 / 2;
+            object-fit: cover;
+            border-radius: 14px;
+            box-shadow: 0 0 30px 20px #00000040;
+        }
+    }
+}

@@ -46,4 +46,15 @@
             color: $text-light;
         }
     }
+
+    &--white {
+        background-color: transparent;
+        border-color: $text-light;
+        color: $text-light;
+
+        &:hover {
+            background-color: lighten($text-light, 10%);
+            color: $text-color;
+        }
+    }
 }

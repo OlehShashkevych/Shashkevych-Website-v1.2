@@ -1,0 +1,92 @@
+//================ Blog Section ================
+
+.blog {
+    // Стили для заголовков и подзаголовков берем из portfolio
+    &__subtitle {
+        font-size: 14px;
+        line-height: 2;
+        font-weight: 400;
+        margin-bottom: 1rem;
+    }
+
+    &__title {
+        font-family: $font-family-accent;
+        font-size: 2rem;
+        font-weight: 700;
+        line-height: 120%;
+        margin-bottom: clamp(40px, 5vw, 96px);
+        text-align: left;
+        color: $text-color;
+        margin-top: 0;
+
+        @media (min-width: $breakpoint-sm) {
+            font-size: 3rem;
+        }
+    }
+
+    // Сетка на 2 колонки
+    &__grid {
+        display: grid;
+        gap: 30px 20px;
+        grid-template-columns: 1fr;
+
+        @media (min-width: $breakpoint-sm) {
+            // Для планшетов и десктопов делаем 2 колонки
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+}
+
+.blog-card {
+    position: relative;
+    display: flex;
+    width: 100%;
+    height: auto;
+    min-height: 30vw;
+    border-radius: 14px;
+    overflow: hidden;
+    background-size: cover;
+    background-position: center;
+    padding: clamp(20px,4vw,64px);
+
+    // Оверлей
+    &::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background-color: rgba(0, 0, 0, .66);
+        backdrop-filter: grayscale(1);
+        z-index: 1;
+    }
+
+    &__inner {
+        position: relative;
+        z-index: 2;
+        flex-grow: 1;
+        color: $text-light;
+        text-decoration: none;
+        max-width: 520px;
+    }
+
+    &__title {
+        margin-bottom: 1rem;
+        line-height: 120%;
+        font-size: 26px;
+        font-size: clamp(26px, 17.5492957746px + 1.6901408451vw, 50px);
+        font-weight: 700;
+        letter-spacing: -0.05em;
+    }
+
+    &__text {
+        margin: 0 0 2.5rem;
+        line-height: 1.5;
+        font-weight: 400;
+    }
+
+    &__btn {
+        padding: 0 1.6em;
+        font-size: 18px;
+        line-height: 72px;
+        height: 72px;
+    }
+}

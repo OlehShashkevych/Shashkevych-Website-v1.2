@@ -83,6 +83,12 @@
         display: none; // Скрываем кнопки на мобильных
     }
 
+    @media (min-width: $breakpoint-sm) and (max-width: $breakpoint-lg) {
+        &__buttons *:last-child {
+            display: none;
+        }
+    }
+
     // Стили для планшетов и десктопов (начинаются с 768px)
     @media (min-width: $breakpoint-sm) {
         &__nav {
